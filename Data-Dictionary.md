@@ -2,207 +2,230 @@
 Description for rule 1.
 
 # Alphabetical
-HCUP Data Element |Years |File(s) for years other than 2015 |File(s) in 2015|
-| ---                    | ---                  | --- | --- |
-| ~~ADAYWK~~             |1988-1997             |Core | |
-|AGE                     |1988-2015             |Core |Core|
-|AGE_NEONATE             |2012-2015             |Core |Core|
-|AGEDAY                  |1988-2011             |Core | |
-|AHAID                   |1988-2011             |Hospital | |
-|AMONTH                  |1988-2015             |Core |Core|
-|APRDRG                  |2002-2015             |Severity |Q1Q3 and Q4 Severity|
-|APRDRG_Risk_Mortality   |2002-2015             |Severity |Q1Q3 and Q4 Severity|
-|APRDRG_Severity         |2002-2015             |Severity |Q1Q3 and Q4 Severity|
-|APSDRG                  |2002-2009             |Severity | |
-|APSDRG_Charge_Weight    |2002-2009             |Severity | |
-|APSDRG_LOS_Weight       |2002-2009             |Severity | |
-|APSDRG_Mortality_Weight |2002-2009             |Severity | |
-|ASOURCE                 |1988-2011             |Core | |
-|ASOURCE_X               |1988-2011             |Core | |
-|ASOURCEUB92             |2003-2011             |Core | |
-|ATYPE                   |1988-2011             |Core | |
-|AWEEKEND                |1998-2015             |Core |Core|
-|BODYSYSTEMn             |2014-2015 Q3          |Dx_Pr_Grps |Q1Q3 Dx_Pr_Grps (not in Q4)|
-|CCSMGNn                 |2005-2006             |Dx_Pr_Grps | |
-|CCSMSPn                 |2005-2006             |Dx_Pr_Grps | |
-|CHRONn                  |2005-2015 Q3          |Dx_Pr_Grps |Q1Q3 Dx_Pr_Grps (not in Q4)|
-|CHRONBn                 |2005-2013             |Dx_Pr_Grps | |
-|CM_AIDS                 |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_ALCOHOL              |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_ANEMDEF              |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_ARTH                 |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_BLDLOSS              |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_CHF                  |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_CHRNLUNG             |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_COAG                 |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_DEPRESS              |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_DM                   |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_DMCX                 |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_DRUG                 |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_HTN_C                |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_HYPOTHY              |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_LIVER                |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_LYMPH                |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_LYTES                |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_METS                 |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_NEURO                |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_OBESE                |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_PARA                 |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_PERIVASC             |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_PSYCH                |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_PULMCIRC             |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_RENLFAIL             |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_TUMOR                |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_ULCER                |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_VALVE                |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-|CM_WGHTLOSS             |2002-2015 Q3          |Severity |Q1Q3 Severity (not in Q4)|
-| ~~D10CWT_U~~           |1988-1997             |Hospital | |
-| ~~DCCHPRn~~            |1988-1997             |Core | |
-|DIED                    |1988-2015             |Core |Core|
-|DISCWT                  |1998-2015             |Core, Hospital |Core, Hospital|
-| ~~DISCWT_F~~           |1988-1997             |Hospital | |
-| ~~DISCWT_S~~           |1988-1997             |Hospital | |
-| ~~DISCWT_U~~           |1988-1997             |Hospital | |
-|DISCWT10                |1998-2004             |Subsample | |
-| ~~DISCWTcharge~~       |2000                  |Core, Hospital | |
-| ~~DISCWTcharge10~~     |2000                  |Subsample | |
-| ~~DISP~~               |1988-1997             |Core | |
-|DISPUB04                |2007-2011             |Core | |
-|DISPUB92                |1998-2006             |Core | |
-|DISPUniform             |1998-2015             |Core |Core|
-|DQTR                    |1988-2015             |Core |Core|
-|DQTR_X                  |2006-2011             |Core | |
-|DRG                     |1988-2015             |Core |Q1Q3 and Q4 Dx_Pr_Grps|
-|DRG_NoPOA               |2008-2015             |Core |Q1Q3 and Q4 Dx_Pr_Grps|
-| ~~DRG10~~              |1988-1999             |Core | |
-|DRG18                   |1998-2005             |Core | |
-|DRG24                   |2006-2014             |Core | |
-|DRGVER                  |1988-2015             |Core |Q1Q3 and Q4 Dx_Pr_Grps|
-|DS_DX_Category1         |2002-2010             |Severity | |
-|DS_LOS_level            |2002-2007             |Severity | |
-|DS_LOS_Scale            |2002-2007             |Severity | |
-|DS_Mrt_Level            |2002-2007             |Severity | |
-|DS_Mrt_Scale            |2002-2007             |Severity | |
-|DS_RD_Level             |2002-2007             |Severity | |
-|DS_RD_Scale             |2002-2007             |Severity | |
-|DS_Stage1               |2002-2010             |Severity | |
-|DSHOSPID                |1988-2011             |Core | |
-| ~~DSNDX~~              |1988-1997             |Core | |
-| ~~DSNPR~~              |1988-1997             |Core | |
-| ~~DSNUM~~              |1988-1997             |Core | |
-| ~~DSTYPE~~             |1988-1997             |Core | |
-|DXn                     |1988-2015 Q3          |Core |Q1Q3 Dx_Pr_Grps (not in Q4)|
-|DXCCSn                  |1998-2015 Q3          |Core |Q1Q3 Dx_Pr_Grps (not in Q4)|
-|DXMCCSn                 |2009-2015 Q3          |Dx_Pr_Grps |Q1Q3 Dx_Pr_Grps (not in Q4) |
-|~~DXSYS~~               |1988-1997             |Core | |
-|DXVER                   |2014-2015             |Core2_Internal |Q1Q3_ and Q4_Dx_Pr_Grps_Internal|
-| ~~DXVn~~               |1988-1997             |Core | |
-|E_CCSn                  |2003-2015 Q3          |Core |Q1Q3 Dx_Pr_Grps (not in Q4)|
-|E_MCCSn                 |2009-2015 Q3          |Dx_Pr_Grps |Q1Q3 Dx_Pr_Grps (not in Q4)|
-|ECCSMGNn                |2005-2006             |Dx_Pr_Grps | |
-|ECODEn                  |2003-2015 Q3          |Core |Q1Q3 Dx_Pr_Grps (not in Q4)|
-|ELECTIVE                |2002-2015             |Core |Core|
-|FEMALE                  |1998-2015             |Core |Core|
-| ~~H_BEDSZ~~            |1993-1997             |Hospital | |
-| H_CONTRL               |1993-1997, 2008-2015  |Hospital |Hospital|
-| ~~H_LOC~~              |1993-1997             |Hospital | |
-| ~~H_LOCTCH~~           |1993-1997             |Hospital | |
-| ~~H_REGION~~           |1993-1997             |Hospital | |
-| ~~H_TCH~~              |1993-1997             |Hospital | |
-|HCUP_ED                 |2007-2015             |Core |Core|
-|HFIPSSTCO               |2004-2011             |Hospital | |
-|HOSP_BEDSIZE            |1998-2015             |Hospital |Hospital|
-|HOSP_CONTROL            |1998-2011             |Hospital | |
-|HOSP_DIVISION           |2012-2015             |Core, Hospital |Core, Hospital|
-|HOSP_LOCATION           |1998-2011             |Hospital                               | |
-|HOSP_LOCTEACH           |1998-2015             |Hospital                               |Hospital|
-|HOSP_LPNFTEAPD          |2007-2011             |Hospital                               | |
-|HOSP_MHSCLUSTER         |2007-2011             |Hospital                               | |
-|HOSP_MHSMEMBER          |2007-2011             |Hospital                               | |
-|HOSP_NAFTEAPD           |2007-2011             |Hospital                               | |
-|HOSP_NIS                |2012-2015             |Core, Hospital, Severity, Dx_Pr_Grps   |Core, Hospital, Q1Q3 and Q4 Severity, Q1Q3 and Q4 Dx_Pr_Grps|
-|HOSP_OPSURGPCT          |2007-2011             |Hospital                               | |
-|HOSP_REGION             |1998-2015             |Hospital                               |Hospital|
-|HOSP_RNFTEAPD           |2007-2011             |Hospital                               | |
-|HOSP_RNPCT              |2007-2011             |Hospital                               | |
-|HOSP_TEACH              |1998-2011             |Hospital                               | |
-|HOSPADDR                |1993-2011             |Hospital                               | |
-|HOSPBRTH                |2006-2015 Q3          |Core                                   |Q1Q3 Dx_Pr_Grps (not in Q4)|
-|HOSPCITY                |1993-2011             |Hospital                               | |
-|HOSPID                  |1998-2011             |Core, Hospital, Severity, Dx_Pr_Grps   | |
-|HOSPNAME                |1993-2011             |Hospital                               | |
-|HOSPST                  |1988-2011             |Core, Hospital                         | |
-|HOSPSTCO                |1988-2011             |Core (1988-2002), Hospital (2002-2011) | |
-|HOSPWT                  |1998-2011             |Hospital | |
-| ~~HOSPWT_F~~           |1988-1997             |Hospital | |
-| ~~HOSPWT_S~~           |1988-1997             |Hospital | |
-| ~~HOSPWT_U~~           |1988-1997             |Hospital | |
-|HOSPZIP                 |1993-2011             |Hospital | |
-|I10_DXn                 |2015 Q4               |  |Q4 DX_Pr_Grps|
-|I10_ECausen             |2015 Q4               |  |Q4 DX_Pr_Grps|
-|I10_NDX                 |2015 Q4               |  |Q4 DX_Pr_Grps|
-|I10_NECAUSE             |2015 Q4               |  |Q4 DX_Pr_Grps|
-|I10_NPR                 |2015 Q4               |  |Q4 DX_Pr_Grps|
-|I10_PRn                 |2015 Q4               |  |Q4 DX_Pr_Grps|
-|IDNUMBER                |1988-2011             |Hospital | |
-|KEY                     |1998-2011             |Core, Severity, Dx_Pr_Grps | |
-|KEY_NIS                 |2012-2015             |Core, Severity, Dx_Pr_Grps |Core, Q1Q3 and Q4 Severity, Q1Q3 and Q4 Dx_Pr_Grps|
-| ~~LOCTEACH~~           |1988-1992             |Hospital | |
-|LOS                     |1988-2015             |Core |Core|
-|LOS_X                   |1988-2011             |Core | |
-|MDC                     |1988-2015             |Core |Q1Q3 and Q4 Dx_Pr_Grps|
-|MDC_NoPOA               |2009-2015             |Core |Q1Q3 and Q4 Dx_Pr_Grps|
-| ~~MDC10~~              |1988-1999             |Core | |
-|MDC18                   |1998-2005             |Core | |
-|MDC24                   |2006-2014             |Core | |
-| ~~MDID_S~~             |1988-2000             |Core | |
-|MDNUM1_R                |2003-2009             |Core | |
-|MDNUM1_S                |2001-2002             |Core | |
-|MDNUM2_R                |2003-2009             |Core | |
-|MDNUM2_S                |2001-2002             |Core | |
-| ~~N_DISC_F~~           |1988-1997             |Hospital | |
-| ~~N_DISC_S~~           |1988-1997             |Hospital | |
-|N_DISC_U                |1988-2015             |Hospital |Hospital|
-| ~~N_HOSP_F~~           |1988-1997             |Hospital | |
-| ~~N_HOSP_S~~           |1988-1997             |Hospital | |
-|N_HOSP_U                |1988-2015             |Hospital |Hospital|
-|NCHRONIC                |2008-2015 Q3          |Core |Q1Q3 Dx_Pr_Grps (not in Q4)|
-|NDX                     |1988-2015 Q3          |Core |Q1Q3 Dx_Pr_Grps (not in Q4)|
-|NECODE                  |2003-2015 Q3          |Core |Q1Q3 Dx_Pr_Grps (not in Q4)|
-|NEOMAT                  |1988-2015 Q3          |Core |Q1Q3 Dx_Pr_Grps (not in Q4)|
-|NIS_STRATUM             |1998-2015             |Core (2000+), Hospital |Core, Hospital|
-|NPR                     |1988-2015 Q3          |Core |Q1Q3 Dx_Pr_Grps (not in Q4)|
-|ORPROC                  |2008-2015 Q3          |Core |Q1Q3 Dx_Pr_Grps (not in Q4)|
-|PAY1                    |1988-2015             |Core |Core|
-| ~~PAY1_N~~             |1988-1997             |Core | |
-|PAY1_X                  |1998-2011             |Core | |
-|PAY2                    |1988-2011             |Core | |
-| ~~PAY2_N~~             |1988-1997             |Core | |
-|PAY2_X                  |1998-2011             |Core | |
-| ~~PCCHPRn~~            |1988-1997             |Core | |
-|PCLASSn                 |2005-2015 Q3          |Dx_Pr_Grps |Q1Q3 Dx_Pr_Grps (not in Q4)|
-|PL_NCHS                 |2013-2015             |Core |Core|
-|PL_NCHS2006             |2007-2012             |Core | |
-|PL_UR_CAT4              |2003-2006             |Core | |
-|PointOfOriginUB04       |2007-2011             |Core | |
-|PointOfOrigin_X         |2007-2011             |Core | |
-|PRn                     |1988-2015 Q3          |Core |Q1Q3 Dx_Pr_Grps (not in Q4)|
-|PRCCSn                  |1998-2015 Q3          |Core |Q1Q3 Dx_Pr_Grps (not in Q4)|
-|PRDAYn                  |1988-2015             |Core |Q1Q3 Dx_Pr_Grps (not in Q4)|
-|PRMCCSn                 |2009-2015 Q3          |Dx_Pr_Grps |Q1Q3 Dx_Pr_Grps (not in Q4)|
-| ~~PROCESS~~            |1988-1997             |Core | |
-| ~~PRSYS~~              |1988-1997             |Core | |
-|PRVER                   |2015                  |  |Q4_Dx_Pr_Grps_Internal|
-| ~~PRVn~~               |1988-1997             |Core | |
-|RACE                    |1988-2015             |Core |Core|
-| ~~S_DISC_S~~           |1988-1997             |Hospital | |
-|S_DISC_U                |1988-2015             |Hospital |Hospital|
-| ~~S_HOSP_S~~           |1988-1997             |Hospital | |
-|S_HOSP_U                |1988-2015             |Hospital |Hospital|
-| ~~SEQ~~                |1988-1997             |Core | |
-| ~~SEQ_SID~~            |1993-1997             |Core | |
-|SERVICELINE             |2014-2015 Q3          |Core |Q1Q3 Dx_Pr_Grps (not in Q4)|
-| ~~SEX~~                |1988-1997             |Core | |
-| ~~ST_BEDSZ~~           |1988-1992             |Hospital | |
-| ~~ST_OWNER~~           |1988-1992             |Hospital | |
-| ~~ST_REG~~             |1988-1992             |Hospital | |
+| HCUP Data Element                                                                                  | Years               | File(s)                     | Data Type     | Null | Description |
+| -------------------------------------------------------------------------------------------------- | ------------------- | --------------------------- | ------------- | ---- | ----------- |
+| ~~ADAYWK~~                                                                                         |1988-1997            | C                           |               |      ||
+|[AGE](https://www.hcup-us.ahrq.gov/db/vars/age/nisnote.jsp)                                         |1988-2015            | C                           | VARCHAR(3)    | 1    ||
+|[AGE_NEONATE](https://www.hcup-us.ahrq.gov/db/vars/age_neonate/nisnote.jsp)                         |2012-2015            | C                           | VARCHAR(1)    | 1    ||
+|[AGEDAY](https://www.hcup-us.ahrq.gov/db/vars/ageday/nisnote.jsp)                                   |1988-2011            | C                           |               | 1    ||
+|[AHAID](https://www.hcup-us.ahrq.gov/db/vars/ahaid/nisnote.jsp)                                     |1988-2011            | H                           |               | 1    ||
+|[AMONTH](https://www.hcup-us.ahrq.gov/db/vars/amonth/nisnote.jsp)                                   |1988-2015            | C                           | VARCHAR(2)    | 1    ||
+|[APRDRG](https://www.hcup-us.ahrq.gov/db/vars/aprdrg/nisnote.jsp)                                   |2002-2015            | S                           |               | 1    ||
+|[APRDRG_Risk_Mortality](https://www.hcup-us.ahrq.gov/db/vars/aprdrg_risk_mortality/nisnote.jsp)     |2002-2015            | S                           |               | 1    ||
+|[APRDRG_Severity](https://www.hcup-us.ahrq.gov/db/vars/aprdrg_severity/nisnote.jsp)                 |2002-2015            | S                           |               | 1    ||
+|[APSDRG](https://www.hcup-us.ahrq.gov/db/vars/apsdrg/nisnote.jsp)                                   |2002-2009            | S                           |               | 1    ||
+|[APSDRG_Charge_Weight](https://www.hcup-us.ahrq.gov/db/vars/apsdrg_charge_weight/nisnote.jsp)       |2002-2009            | S                           |               | 1    ||
+|[APSDRG_LOS_Weight](https://www.hcup-us.ahrq.gov/db/vars/apsdrg_los_weight/nisnote.jsp)             |2002-2009            | S                           |               | 1    ||
+|[APSDRG_Mortality_Weight](https://www.hcup-us.ahrq.gov/db/vars/apsdrg_mortality_weight/nisnote.jsp) |2002-2009            | S                           |               | 1    ||
+| AQTR                                                                                               |???                  | S                           | VARCHAR(2)    | 1    ||
+| ASEASON                                                                                            |???                  | S                           | VARCHAR(2)    | 1    | ??? |
+|[ASOURCE](https://www.hcup-us.ahrq.gov/db/vars/asource/nisnote.jsp)                                 |1988-2011            | C                           | VARCHAR(1)    | 1    ||
+| ~~ASOURCE_X~~                                                                                      |1988-2011            | C                           |               | 1    ||
+| ~~ASOURCEUB92~~                                                                                    |2003-2011            | C                           |               | 1    ||
+|[ATYPE](https://www.hcup-us.ahrq.gov/db/vars/atype/nisnote.jsp)                                     |1988-2011            | C                           | VARCHAR(2)    | 1    ||
+|[AWEEKEND](https://www.hcup-us.ahrq.gov/db/vars/aweekend/nisnote.jsp)                               |1998-2015            | C                           | VARCHAR(2)    | 1    ||
+|[BODYSYSTEMn](https://www.hcup-us.ahrq.gov/db/vars/bodysystemn/nisnote.jsp)                         |2014-2015 Q3         | D                           |               | 1    ||
+| CCR_NIS                                                                                            |???                  |???                          | DOUBLE        | 1    ||
+|[CCSMGNn](https://www.hcup-us.ahrq.gov/db/vars/ccsmgnn/nisnote.jsp)                                 |2005-2006            | D                           |               | 1    ||
+|[CCSMSPn](https://www.hcup-us.ahrq.gov/db/vars/ccsmspn/nisnote.jsp)                                 |2005-2006            | D                           |               | 1    ||
+|[CHRONn](https://www.hcup-us.ahrq.gov/db/vars/chronn/nisnote.jsp)                                   |2005-2015 Q3         | D                           |               | 1    ||
+|[CHRONBn](https://www.hcup-us.ahrq.gov/db/vars/chronbn/nisnote.jsp)                                 |2005-2013            | D                           |               | 1    ||
+| -------------------------------------------------------------------------------------------------- | ------------------- | --------------------------- | ------------- | ---- | ----------- |
+|[AIDS](https://www.hcup-us.ahrq.gov/db/vars/cm_aids/nisnote.jsp) (CM_AIDS)                          |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[ALCOHOL](https://www.hcup-us.ahrq.gov/db/vars/cm_alcohol/nisnote.jsp) (CM_ALCOHOL)                 |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[ANEMDEF](https://www.hcup-us.ahrq.gov/db/vars/cm_anemdef/nisnote.jsp) (CM_ANEMDEF)                 |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[ARTH](https://www.hcup-us.ahrq.gov/db/vars/cm_arth/nisnote.jsp) (CM_ARTH)                          |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[BLDLOSS](https://www.hcup-us.ahrq.gov/db/vars/cm_bldloss/nisnote.jsp) (CM_BLDLOSS)                 |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[CHF](https://www.hcup-us.ahrq.gov/db/vars/cm_chf/nisnote.jsp) (CM_CHF)                             |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[CHRNLUNG](https://www.hcup-us.ahrq.gov/db/vars/cm_chrnlung/nisnote.jsp) (CM_CHRNLUNG)              |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[COAG](https://www.hcup-us.ahrq.gov/db/vars/cm_coag/nisnote.jsp) (CM_COAG)                          |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[DEPRESS](https://www.hcup-us.ahrq.gov/db/vars/cm_depress/nisnote.jsp) (CM_DEPRESS)                 |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[DM](https://www.hcup-us.ahrq.gov/db/vars/cm_dm/nisnote.jsp) (CM_DM)                                |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[DMCX](https://www.hcup-us.ahrq.gov/db/vars/cm_dmcx/nisnote.jsp) (CM_DMCX)                          |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[DRUG](https://www.hcup-us.ahrq.gov/db/vars/cm_drug/nisnote.jsp) (CM_DRUG)                          |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[HTN_C](https://www.hcup-us.ahrq.gov/db/vars/cm_htn_c/nisnote.jsp) (CM_HTN_C)                       |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[HYPOTHY](https://www.hcup-us.ahrq.gov/db/vars/cm_hypothy/nisnote.jsp) (CM_HYPOTHY)                 |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[LIVER](https://www.hcup-us.ahrq.gov/db/vars/cm_liver/nisnote.jsp) (CM_LIVER)                       |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[LYMPH](https://www.hcup-us.ahrq.gov/db/vars/cm_lymph/nisnote.jsp) (CM_LYMPH)                       |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[LYTES](https://www.hcup-us.ahrq.gov/db/vars/cm_lytes/nisnote.jsp) (CM_LYTES)                       |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[METS](https://www.hcup-us.ahrq.gov/db/vars/cm_mets/nisnote.jsp) (CM_METS)                          |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[NEURO](https://www.hcup-us.ahrq.gov/db/vars/cm_neuro/nisnote.jsp) (CM_NEURO)                       |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[OBESE](https://www.hcup-us.ahrq.gov/db/vars/cm_obese/nisnote.jsp) (CM_OBESE)                       |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[PARA](https://www.hcup-us.ahrq.gov/db/vars/cm_para/nisnote.jsp) (CM_PARA)                          |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[PERIVASC](https://www.hcup-us.ahrq.gov/db/vars/cm_perivasc/nisnote.jsp) (CM_PERIVASC)              |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[PSYCH](https://www.hcup-us.ahrq.gov/db/vars/cm_psych/nisnote.jsp) (CM_PSYCH)                       |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[PULMCIRC](https://www.hcup-us.ahrq.gov/db/vars/cm_pulmcirc/nisnote.jsp) (CM_PULMCIRC)              |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[RENLFAIL](https://www.hcup-us.ahrq.gov/db/vars/cm_renlfail/nisnote.jsp) (CM_RENLFAIL)              |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[TUMOR](https://www.hcup-us.ahrq.gov/db/vars/cm_tumor/nisnote.jsp) (CM_TUMOR)                       |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[ULCER](https://www.hcup-us.ahrq.gov/db/vars/cm_ulcer/nisnote.jsp) (CM_ULCER)                       |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[VALVE](https://www.hcup-us.ahrq.gov/db/vars/cm_valve/nisnote.jsp) (CM_VALVE)                       |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+|[WGHTLOSS](https://www.hcup-us.ahrq.gov/db/vars/cm_wghtloss/nisnote.jsp) (CM_WGHTLOSS)              |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
+| -------------------------------------------------------------------------------------------------- | ------------------- | --------------------------- | ------------- | ---- | ----------- |
+| ~~D10CWT_U~~                                                                                       |1988-1997            | H                           |               | 1    ||
+| ~~DCCHPRn~~                                                                                        |1988-1997            | C                           |               | 1    ||
+|[DIED](https://www.hcup-us.ahrq.gov/db/vars/died/nisnote.jsp)                                       |1988-2015            | C                           | VARCHAR(2)    | 1    ||
+|[DISCWT](https://www.hcup-us.ahrq.gov/db/vars/discwt/nisnote.jsp)                                   |1998-2015            | C H                         | DOUBLE        | 1    ||
+| ~~DISCWT_F~~                                                                                       |1988-1997            | H                           |               | 1    ||
+| ~~DISCWT_S~~                                                                                       |1988-1997            | H                           |               | 1    ||
+| ~~DISCWT_U~~                                                                                       |1988-1997            | H                           |               | 1    ||
+| ~~DISCWT10~~                                                                                       |1998-2004            | Sb                          |               | 1    ||
+|[DISCWTcharge](https://www.hcup-us.ahrq.gov/db/vars/discwtcharge/nisnote.jsp)                       |2000 (2007???)       | C H                         | DOUBLE        | 1    ||
+| ~~DISCWTcharge10~~                                                                                 |2000                 | Sb                          |               | 1    ||
+| ~~DISP~~                                                                                           |1988-1997            | C                           |               | 1    ||
+| ~~DISPUB04~~                                                                                       |2007-2011            | C                           |               | 1    ||
+| ~~DISPUB92~~                                                                                       |1998-2006            | C                           |               | 1    ||
+|[DISPUniform](https://www.hcup-us.ahrq.gov/db/vars/dispuniform/nisnote.jsp)                         |1998-2015            | C                           | VARCHAR(2)    | 1    ||
+|[DQTR](https://www.hcup-us.ahrq.gov/db/vars/dqtr/nisnote.jsp)                                       |1988-2015            | C                           | INTEGER(1)    | 1    ||
+| ~~DQTR_X~~                                                                                         |2006-2011            | C                           |               | 1    ||
+|[DRG](https://www.hcup-us.ahrq.gov/db/vars/drg/nisnote.jsp)                                         |1988-2015            | C                           | VARCHAR(3)    | 1    ||
+|[DRG_NoPOA](https://www.hcup-us.ahrq.gov/db/vars/drg_nopoa/nisnote.jsp)                             |2008-2015            | C                           | VARCHAR(3)    | 1    ||
+| ~~DRG10~~                                                                                          |1988-1999            | C                           |               | 1    ||
+| ~~DRG18~~                                                                                          |1998-2005            | C                           |               | 1    ||
+|[DRG24](https://www.hcup-us.ahrq.gov/db/vars/drg24/nisnote.jsp)                                     |2006-2014            | C                           | VARCHAR(3)    | 1    ||
+|[DRGVER](https://www.hcup-us.ahrq.gov/db/vars/drgver/nisnote.jsp)                                   |1988-2015            | C                           | INTEGER(2)    | 1    ||
+|[DS_DX_Category1](https://www.hcup-us.ahrq.gov/db/vars/ds_dx_category1/nisnote.jsp)                 |2002-2010            | S                           |               | 1    ||
+|[DS_LOS_level](https://www.hcup-us.ahrq.gov/db/vars/ds_los_level/nisnote.jsp)                       |2002-2007            | S                           |               | 1    ||
+|[DS_LOS_Scale](https://www.hcup-us.ahrq.gov/db/vars/ds_los_scale/nisnote.jsp)                       |2002-2007            | S                           |               | 1    ||
+|[DS_Mrt_Level](https://www.hcup-us.ahrq.gov/db/vars/ds_mrt_level/nisnote.jsp)                       |2002-2007            | S                           |               | 1    ||
+|[DS_Mrt_Scale](https://www.hcup-us.ahrq.gov/db/vars/ds_mrt_scale/nisnote.jsp)                       |2002-2007            | S                           |               | 1    ||
+|[DS_RD_Level](https://www.hcup-us.ahrq.gov/db/vars/ds_rd_level/nisnote.jsp)                         |2002-2007            | S                           |               | 1    ||
+|[DS_RD_Scale](https://www.hcup-us.ahrq.gov/db/vars/ds_rd_scale/nisnote.jsp)                         |2002-2007            | S                           |               | 1    ||
+|[DS_Stage1](https://www.hcup-us.ahrq.gov/db/vars/ds_stage1/nisnote.jsp)                             |2002-2010            | S                           |               | 1    ||
+|[DSHOSPID](https://www.hcup-us.ahrq.gov/db/vars/dshospid/nisnote.jsp)                               |1988-2011            | C                           |               | 1    ||
+| ~~DSNDX~~                                                                                          |1988-1997            | C                           |               | 1    ||
+| ~~DSNPR~~                                                                                          |1988-1997            | C                           |               | 1    ||
+| ~~DSNUM~~                                                                                          |1988-1997            | C                           |               | 1    ||
+| ~~DSTYPE~~                                                                                         |1988-1997            | C                           |               | 1    ||
+|[DXn](https://www.hcup-us.ahrq.gov/db/vars/dxn/nisnote.jsp)                                         |1988-2015 Q3         | C                           | VARCHAR(5)    | 1    ||
+|[DXCCSn](https://www.hcup-us.ahrq.gov/db/vars/dxccsn/nisnote.jsp)                                   |1998-2015 Q3         | C                           | VARCHAR(4)    | 1    ||
+|[DXMCCSn](https://www.hcup-us.ahrq.gov/db/vars/dxmccsn/nisnote.jsp)                                 |2009-2015 Q3         | D                           |               | 1    ||
+|~~DXSYS~~                                                                                           |1988-1997            | C                           |               | 1    ||
+|[DXVER](https://www.hcup-us.ahrq.gov/db/vars/dxver/nisnote.jsp)                                     |2014-2015            | C                           |               | 1    ||
+| ~~DXVn~~                                                                                           |1988-1997            | C                           |               | 1    ||
+|[E_CCSn](https://www.hcup-us.ahrq.gov/db/vars/e_ccsn/nisnote.jsp)                                   |2003-2015 Q3         | C                           | VARCHAR(4)    | 1    ||
+|[E_MCCSn](https://www.hcup-us.ahrq.gov/db/vars/e_mccsn/nisnote.jsp)                                 |2009-2015 Q3         | D                           |               | 1    ||
+|[ECCSMGNn](https://www.hcup-us.ahrq.gov/db/vars/eccsmgnn/nisnote.jsp)                               |2005-2006            | D                           |               | 1    ||
+|[ECODEn](https://www.hcup-us.ahrq.gov/db/vars/ecoden/nisnote.jsp)                                   |2003-2015 Q3         | C                           | VARCHAR(5)    | 1    ||
+|[ELECTIVE](https://www.hcup-us.ahrq.gov/db/vars/elective/nisnote.jsp)                               |2002-2015            | C                           | VARCHAR(2)    | 1    ||
+|[FEMALE](https://www.hcup-us.ahrq.gov/db/vars/female/nisnote.jsp)                                   |1998-2015            | C                           | VARCHAR(2)    | 1    ||
+| ~~H_BEDSZ~~                                                                                        |1993-1997            | H                           |               | 1    ||
+|[H_CONTRL](https://www.hcup-us.ahrq.gov/db/vars/h_contrl/nisnote.jsp)                               |1993-1997, 2008-2015 | H                           | VARCHAR(1)    | 1    ||
+| ~~H_LOC~~                                                                                          |1993-1997            | H                           |               | 1    ||
+| ~~H_LOCTCH~~                                                                                       |1993-1997            | H                           |               | 1    ||
+| ~~H_REGION~~                                                                                       |1993-1997            | H                           |               | 1    ||
+| ~~H_TCH~~                                                                                          |1993-1997            | H                           |               | 1    ||
+|[HCUP_ED](https://www.hcup-us.ahrq.gov/db/vars/hcup_ed/nisnote.jsp)                                 |2007-2015            | C                           | INTEGER(1)    | 1    ||
+|[HFIPSSTCO](https://www.hcup-us.ahrq.gov/db/vars/hfipsstco/nisnote.jsp)                             |2004-2011            | H                           | INTEGER(5)    | 1    ||
+|[HOSP_BEDSIZE](https://www.hcup-us.ahrq.gov/db/vars/hosp_bedsize/nisnote.jsp)                       |1998-2015            | H                           | VARCHAR(1)    | 1    ||
+|[HOSP_CONTROL](https://www.hcup-us.ahrq.gov/db/vars/hosp_control/nisnote.jsp)                       |1998-2011            | H                           | VARCHAR(1)    | 1    ||
+|[HOSP_DIVISION](https://www.hcup-us.ahrq.gov/db/vars/hosp_division/nisnote.jsp)                     |2012-2015            | C H                         | INTEGER(1)    | 1    ||
+|[HOSP_LOCATION](https://www.hcup-us.ahrq.gov/db/vars/hosp_location/nisnote.jsp)                     |1998-2011            | H                           | VARCHAR(1)    | 1    ||
+|[HOSP_LOCTEACH](https://www.hcup-us.ahrq.gov/db/vars/hosp_locteach/nisnote.jsp)                     |1998-2015            | H                           | VARCHAR(1)    | 1    ||
+|[HOSP_LPNFTEAPD](https://www.hcup-us.ahrq.gov/db/vars/hosp_lpnfteapd/nisnote.jsp)                   |2007-2011            | H                           | DOUBLE        | 1    ||
+|[HOSP_MHSCLUSTER](https://www.hcup-us.ahrq.gov/db/vars/hosp_mhscluster/nisnote.jsp)                 |2007-2011            | H                           | INTEGER(1)    | 1    ||
+|[HOSP_MHSMEMBER](https://www.hcup-us.ahrq.gov/db/vars/hosp_mhsmember/nisnote.jsp)                   |2007-2011            | H                           | VARCHAR(1)    | 1    ||
+|[HOSP_NAFTEAPD](https://www.hcup-us.ahrq.gov/db/vars/hosp_nafteapd/nisnote.jsp)                     |2007-2011            | H                           | DOUBLE        | 1    ||
+|[HOSP_NIS](https://www.hcup-us.ahrq.gov/db/vars/hosp_nis/nisnote.jsp)                               |2012-2015            | C H, S, Dx                  |               | 1    ||
+|[HOSP_OPSURGPCT](https://www.hcup-us.ahrq.gov/db/vars/hosp_opsurgpct/nisnote.jsp)                   |2007-2011            | H                           | INTEGER(3)    | 1    ||
+|[HOSP_REGION](https://www.hcup-us.ahrq.gov/db/vars/hosp_region/nisnote.jsp)                         |1998-2015            | H                           | INTEGER(1)    | 1    ||
+|[HOSP_RNFTEAPD](https://www.hcup-us.ahrq.gov/db/vars/hosp_rnfteapd/nisnote.jsp)                     |2007-2011            | H                           | DOUBLE        | 1    ||
+|[HOSP_RNPCT](https://www.hcup-us.ahrq.gov/db/vars/hosp_rnpct/nisnote.jsp)                           |2007-2011            | H                           | INTEGER(3)    | 1    ||
+|[HOSP_TEACH](https://www.hcup-us.ahrq.gov/db/vars/hosp_teach/nisnote.jsp)                           |1998-2011            | H                           | INTEGER(1)    | 1    ||
+|[HOSPADDR](https://www.hcup-us.ahrq.gov/db/vars/hospaddr/nisnote.jsp)                               |1993-2011            | H                           | VARCHAR(30)   | 1    ||
+|[HOSPBRTH](https://www.hcup-us.ahrq.gov/db/vars/hospbrth/nisnote.jsp)                               |2006-2015 Q3         | C                           | VARCHAR(2)    | 1    ||
+|[HOSPCITY](https://www.hcup-us.ahrq.gov/db/vars/hospcity/nisnote.jsp)                               |1993-2011            | H                           | VARCHAR(20)   | 1    ||
+|[HOSPID](https://www.hcup-us.ahrq.gov/db/vars/hospid/nisnote.jsp)                                   |1998-2011            | C H, S, Dx                  | VARCHAR(5)    | 1    ||
+|[HOSPNAME](https://www.hcup-us.ahrq.gov/db/vars/hospname/nisnote.jsp)                               |1993-2011            | H                           | VARCHAR(30)   | 1    ||
+|[HOSPST](https://www.hcup-us.ahrq.gov/db/vars/hospst/nisnote.jsp)                                   |1988-2011            | C H                         | VARCHAR(2)    | 1    ||
+|[HOSPSTCO](https://www.hcup-us.ahrq.gov/db/vars/hospstco/nisnote.jsp)                               |1988-2011            | C(1988-2002), H (2002-2011) | INTEGER(5)    | 1    ||
+|[HOSPWT](https://www.hcup-us.ahrq.gov/db/vars/hospwt/nisnote.jsp)                                   |1998-2011            | H                           | DOUBLE        | 1    ||
+| ~~HOSPWT_F~~                                                                                       |1988-1997            | H                           |               | 1    ||
+| ~~HOSPWT_S~~                                                                                       |1988-1997            | H                           |               | 1    ||
+| ~~HOSPWT_U~~                                                                                       |1988-1997            | H                           |               | 1    ||
+|[HOSPZIP](https://www.hcup-us.ahrq.gov/db/vars/hospzip/nisnote.jsp)                                 |1993-2011            | H                           | VARCHAR(5)    | 1    ||
+| ~~I10_DXn~~                                                                                        |2015 Q4              |                             |               | 1    ||
+| ~~I10_ECausen~~                                                                                    |2015 Q4              |                             |               | 1    ||
+| ~~I10_NDX~~                                                                                        |2015 Q4              |                             |               | 1    ||
+| ~~I10_NECAUSE~~                                                                                    |2015 Q4              |                             |               | 1    ||
+| ~~I10_NPR~~                                                                                        |2015 Q4              |                             |               | 1    ||
+| ~~I10_PRn~~                                                                                        |2015 Q4              |                             |               | 1    ||
+|[IDNUMBER](https://www.hcup-us.ahrq.gov/db/vars/idnumber/nisnote.jsp)                               |1988-2011            | H                           |               | 1    ||
+|[KEY](https://www.hcup-us.ahrq.gov/db/vars/key/nisnote.jsp)                                         |1998-2011            | C S, Dx                     | DOUBLE        | 1    ||
+| ~~KEY_NIS~~                                                                                        |2012-2015            | C S, Dx                     |               | 1    ||
+| ~~LOCTEACH~~                                                                                       |1988-1992            | H                           |               | 1    ||
+|[LOS](https://www.hcup-us.ahrq.gov/db/vars/los/nisnote.jsp)                                         |1988-2015            | C                           | VARCHAR(3)    | 1    ||
+|[LOS_X](https://www.hcup-us.ahrq.gov/db/vars/los_x/nisnote.jsp)                                     |1988-2011            | C                           |               | 1    ||
+|[MDC](https://www.hcup-us.ahrq.gov/db/vars/mdc/nisnote.jsp)                                         |1988-2015            | C                           | INTEGER(2)    | 1    ||
+|[MDC_NoPOA](https://www.hcup-us.ahrq.gov/db/vars/mdc_nopoa/nisnote.jsp)                             |2009-2015            | C                           | INTEGER(2)    | 1    ||
+| ~~MDC10~~                                                                                          |1988-1999            | C                           |               | 1    ||
+|[MDC18](https://www.hcup-us.ahrq.gov/db/vars/mdc18/nisnote.jsp)                                     |1998-2005            | C                           |               | 1    ||
+|[MDC24](https://www.hcup-us.ahrq.gov/db/vars/mdc24/nisnote.jsp)                                     |2006-2014            | C                           | INTEGER(3)    | 1    ||
+| ~~MDID_S~~                                                                                         |1988-2000            | C                           |               | 1    ||
+|[MDNUM1_R](https://www.hcup-us.ahrq.gov/db/vars/mdnum1_r/nisnote.jsp)                               |2003-2009            | C                           |               | 1    ||
+|[MDNUM1_S](https://www.hcup-us.ahrq.gov/db/vars/mdnum1_s/nisnote.jsp)                               |2001-2002            | C                           |               | 1    ||
+|[MDNUM2_R](https://www.hcup-us.ahrq.gov/db/vars/mdnum2_r/nisnote.jsp)                               |2003-2009            | C                           |               | 1    ||
+|[MDNUM2_S](https://www.hcup-us.ahrq.gov/db/vars/mdnum2_s/nisnote.jsp)                               |2001-2002            | C                           |               | 1    ||
+| ~~N_DISC_F~~                                                                                       |1988-1997            | H                           |               | 1    ||
+| ~~N_DISC_S~~                                                                                       |1988-1997            | H                           |               | 1    ||
+|[N_DISC_U](https://www.hcup-us.ahrq.gov/db/vars/n_disc_u/nisnote.jsp)                               |1988-2015            | H                           | INTEGER(7)    | 1    ||
+| ~~N_HOSP_F~~                                                                                       |1988-1997            H                             |               | 1    ||
+| ~~N_HOSP_S~~                                                                                       |1988-1997            | H                           |               | 1    ||
+|[N_HOSP_U](https://www.hcup-us.ahrq.gov/db/vars/n_hosp_u/nisnote.jsp)                               |1988-2015            | H                           | INTEGER(3)    | 1    ||
+|[NCHRONIC](https://www.hcup-us.ahrq.gov/db/vars/nchronic/nisnote.jsp)                               |2008-2015 Q3         | C                           | VARCHAR(2)    | 1    ||
+|[NDX](https://www.hcup-us.ahrq.gov/db/vars/ndx/nisnote.jsp)                                         |1988-2015 Q3         | C                           | INTEGER(2)    | 1    ||
+|[NECODE](https://www.hcup-us.ahrq.gov/db/vars/necode/nisnote.jsp)                                   |2003-2015 Q3         | C                           | INTEGER(2)    | 1    ||
+|[NEOMAT](https://www.hcup-us.ahrq.gov/db/vars/neomat/nisnote.jsp)                                   |1988-2015 Q3         | C                           | VARCHAR(2)    | 1    ||
+|[NIS_STRATUM](https://www.hcup-us.ahrq.gov/db/vars/nis_stratum/nisnote.jsp)                         |1998-2015            | C(2000+), H                 | VARCHAR(4)    | 1    ||
+|[NPR](https://www.hcup-us.ahrq.gov/db/vars/npr/nisnote.jsp)                                         |1988-2015 Q3         | C                           | INTEGER(2)    | 1    ||
+|[ORPROC](https://www.hcup-us.ahrq.gov/db/vars/orproc/nisnote.jsp)                                   |2008-2015 Q3         | C                           | VARCHAR(2)    | 1    ||
+|[PAY1](https://www.hcup-us.ahrq.gov/db/vars/pay1/nisnote.jsp)                                       |1988-2015            | C                           | VARCHAR(2)    | 1    ||
+| ~~PAY1_N~~                                                                                         |1988-1997            | C                           |               | 1    ||
+|[PAY1_X](https://www.hcup-us.ahrq.gov/db/vars/pay1_x/nisnote.jsp)                                   |1998-2011            | C                           |               | 1    ||
+|[PAY2](https://www.hcup-us.ahrq.gov/db/vars/pay2/nisnote.jsp)                                       |1988-2011            | C                           |               | 1    ||
+| ~~PAY2_N~~                                                                                         |1988-1997            | C                           |               | 1    ||
+|[PAY2_X](https://www.hcup-us.ahrq.gov/db/vars/pay2_x/nisnote.jsp)                                   |1998-2011            | C                           |               | 1    ||
+| ~~PCCHPRn~~                                                                                        |1988-1997            | C                           |               | 1    ||
+|[PCLASSn](https://www.hcup-us.ahrq.gov/db/vars/pclassn/nisnote.jsp)                                 |2005-2015 Q3         | D                           |               | 1    ||
+|[PL_NCHS](https://www.hcup-us.ahrq.gov/db/vars/pl_nchs/nisnote.jsp)                                 |2013-2015            | C                           | VARCHAR(1)    | 1    ||
+|[PL_NCHS2006](https://www.hcup-us.ahrq.gov/db/vars/pl_nchs2006/nisnote.jsp)                         |2007-2012            | C                           |               | 1    ||
+|[PL_UR_CAT4](https://www.hcup-us.ahrq.gov/db/vars/pl_ur_cat4/nisnote.jsp)                           |2003-2006            | C                           |               | 1    ||
+|[PointOfOriginUB04](https://www.hcup-us.ahrq.gov/db/vars/pointoforiginub04/nisnote.jsp)             |2007-2011            | C                           | VARCHAR(1)    | 1    ||
+|[PointOfOrigin_X](https://www.hcup-us.ahrq.gov/db/vars/pointoforigin_x/nisnote.jsp)                 |2007-2011            | C                           |               | 1    ||
+|[PRn](https://www.hcup-us.ahrq.gov/db/vars/prn/nisnote.jsp)                                         |1988-2015 Q3         | C                           | VARCHAR(4)    | 1    ||
+|[PRCCSn](https://www.hcup-us.ahrq.gov/db/vars/prccsn/nisnote.jsp)                                   |1998-2015 Q3         | C                           | VARCHAR(3)    | 1    ||
+|[PRDAYn](https://www.hcup-us.ahrq.gov/db/vars/prdayn/nisnote.jsp)                                   |1988-2015            | C                           | VARCHAR(5)    | 1    ||
+|[PRMCCSn](https://www.hcup-us.ahrq.gov/db/vars/prmccsn/nisnote.jsp)                                 |2009-2015 Q3         | D                           |               | 1    ||
+| ~~PROCESS~~                                                                                        |1988-1997            | C                           |               | 1    ||
+| ~~PRSYS~~                                                                                          |1988-1997            | C                           |               | 1    ||
+| ~~PRVER~~                                                                                          |2015                 |                             |               | 1    ||
+| ~~PRVn~~                                                                                           |1988-1997            | C                           |               | 1    ||
+|[RACE](https://www.hcup-us.ahrq.gov/db/vars/race/nisnote.jsp)                                       |1988-2015            | C                           | VARCHAR(2)    | 1    ||
+| ~~S_DISC_S~~                                                                                       |1988-1997            | H                           |               | 1    ||
+|[S_DISC_U](https://www.hcup-us.ahrq.gov/db/vars/s_disc_u/nisnote.jsp)                               |1988-2015            | H                           | INTEGER(6)    | 1    ||
+| ~~S_HOSP_S~~                                                                                       |1988-1997            | H                           |               | 1    ||
+|[S_HOSP_U](https://www.hcup-us.ahrq.gov/db/vars/s_hosp_u/nisnote.jsp)                               |1988-2015            | H                           | INTEGER(2)    | 1    ||
+| ~~SEQ~~                                                                                            |1988-1997            | C                           |               | 1    ||
+| ~~SEQ_SID~~                                                                                        |1993-1997            | C                           |               | 1    ||
+|[SERVICELINE](https://www.hcup-us.ahrq.gov/db/vars/serviceline/nisnote.jsp)                         |2014-2015 Q3         | C                           | VARCHAR(2)    | 1    ||
+| ~~SEX~~                                                                                            |1988-1997            | C                           |               | 1    ||
+| ~~ST_BEDSZ~~                                                                                       |1988-1992            | H                           |               | 1    ||
+| ~~ST_OWNER~~                                                                                       |1988-1992            | H                           |               | 1    ||
+| ~~ST_REG~~                                                                                         |1988-1992            | H                           |               | 1    ||
+| ~~STRAT_ST~~                                                                                       |1988-1997            | H                           |               | 1    ||
+| ~~STRATUM~~                                                                                        |1988-1997            | H                           |               | 1    ||
+| ~~SURGID_S~~                                                                                       |1988-2000            | C                           |               | 1    ||
+|[TOTAL_DISC](https://www.hcup-us.ahrq.gov/db/vars/total_disc/nisnote.jsp)                           |1998-2015            | H                           | INTEGER(5)    | 1    ||
+|[TOTCHG](https://www.hcup-us.ahrq.gov/db/vars/totchg/nisnote.jsp)                                   |1988-2015            | C                           | VARCHAR(8)    | 1    ||
+|[TOTCHG_X](https://www.hcup-us.ahrq.gov/db/vars/totchg_x/nisnote.jsp)                               |1988-2011            | C                           |               | 1    ||
+| ~~TOTDSCHG~~                                                                                       |1988-1997            | H                           |               | 1    ||
+|[TRAN_IN](https://www.hcup-us.ahrq.gov/db/vars/tran_in/nisnote.jsp)                                 |2008-2015            | C                           | VARCHAR(1)    | 1    ||
+|[TRAN_OUT](https://www.hcup-us.ahrq.gov/db/vars/tran_out/nisnote.jsp)                               |2010-2015            | C                           | VARCHAR(1)    | 1    ||
+| VALVE                                                                                              |???                  | ???                         | VARCHAR(2)    | 1    ||
+| WAGEINDEX                                                                                          |???                  | ???                         | DOUBLE        | 1    | ??? |
+|[YEAR](https://www.hcup-us.ahrq.gov/db/vars/year/nisnote.jsp)                                       |1988-2015            | C H                         | INTEGER(4)    | 0    ||
+|[ZIPINC](https://www.hcup-us.ahrq.gov/db/vars/zipinc/nisnote.jsp)                                   |1998-2002            | C                           |               | 1    ||
+|[ZIPINC_QRTL](https://www.hcup-us.ahrq.gov/db/vars/zipinc_qrtl/nisnote.jsp)                         |2003-2015            | C                           | VARCHAR(1)    | 1    ||
+| ~~ZIPINC4~~                                                                                        |1988-1997            | C                           |               | 1    ||
+| ~~ZIPINC8~~                                                                                        |1988-1997            | C                           |               | 1    ||
+ 
+C = Core, H = Hospital, S = Severity, Dx = Dx_Pr_Grps, C2 = C2_Internal, Sub = Subsample
