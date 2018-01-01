@@ -30,7 +30,7 @@ Description for rule 1.
 |[CCSMSPn](https://www.hcup-us.ahrq.gov/db/vars/ccsmspn/nisnote.jsp)                                 |2005-2006            | D                           |               | 1    ||
 |[CHRONn](https://www.hcup-us.ahrq.gov/db/vars/chronn/nisnote.jsp)                                   |2005-2015 Q3         | D                           |               | 1    ||
 |[CHRONBn](https://www.hcup-us.ahrq.gov/db/vars/chronbn/nisnote.jsp)                                 |2005-2013            | D                           |               | 1    ||
-| -------------------------------------------------------------------------------------------------- | ------------------- | --------------------------- | ------------- | ---- | ----------- |
+|  |  |  |  |  |  |
 |[AIDS](https://www.hcup-us.ahrq.gov/db/vars/cm_aids/nisnote.jsp) (CM_AIDS)                          |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
 |[ALCOHOL](https://www.hcup-us.ahrq.gov/db/vars/cm_alcohol/nisnote.jsp) (CM_ALCOHOL)                 |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
 |[ANEMDEF](https://www.hcup-us.ahrq.gov/db/vars/cm_anemdef/nisnote.jsp) (CM_ANEMDEF)                 |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
