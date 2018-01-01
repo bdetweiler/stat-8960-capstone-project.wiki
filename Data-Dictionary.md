@@ -1,5 +1,5 @@
 # Ordinal
-# Ordinal
+Presented in the order they appear in the CSVs. 
 
 | HCUP Data Element                                                                                  | Years               | File(s)                     | Data Type     | Null | Description |
 | -------------------------------------------------------------------------------------------------- | ------------------- | --------------------------- | ------------- | ---- | ----------- |
