@@ -60,7 +60,7 @@ Description for rule 1.
 |[ULCER](https://www.hcup-us.ahrq.gov/db/vars/cm_ulcer/nisnote.jsp) (CM_ULCER)                       |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
 |[VALVE](https://www.hcup-us.ahrq.gov/db/vars/cm_valve/nisnote.jsp) (CM_VALVE)                       |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
 |[WGHTLOSS](https://www.hcup-us.ahrq.gov/db/vars/cm_wghtloss/nisnote.jsp) (CM_WGHTLOSS)              |2002-2015 Q3         | S                           | VARCHAR(2)    | 1    ||
-| -------------------------------------------------------------------------------------------------- | ------------------- | --------------------------- | ------------- | ---- | ----------- |
+|  |  |  |  |  |  |
 | ~~D10CWT_U~~                                                                                       |1988-1997            | H                           |               | 1    ||
 | ~~DCCHPRn~~                                                                                        |1988-1997            | C                           |               | 1    ||
 |[DIED](https://www.hcup-us.ahrq.gov/db/vars/died/nisnote.jsp)                                       |1988-2015            | C                           | VARCHAR(2)    | 1    ||
