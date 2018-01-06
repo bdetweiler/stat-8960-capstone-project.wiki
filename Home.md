@@ -12,11 +12,15 @@ contact. We then provide recommendations for minimizing the risk and controlling
 # Data
 The primary dataset we are analyzing is the National Inpatient Sample (NIS), a database under the [Healthcare Cost and Utilization Project (H-CUP)](https://www.hcup-us.ahrq.gov/overview.jsp) provided by the [Agency for Healthcare Research and Quality](https://www.ahrq.gov/). 
 
+[Data Dictionary](https://github.com/bdetweiler/stat-8960-capstone-project/wiki/Data-Dictionary)
+
 We looked at years 2001 - 2014. These may be obtained through AHRQ after completing the [HCUP Data Usage Training](https://www.hcup-us.ahrq.gov/tech_assist/dua.jsp) and signing two Data Usage Agreements. 
 
 # Data Interpretation, Research Design, and Data Analysis
 
 There are several special considerations that must be taken into account when performing any analysis on this dataset. 
+
+These design considerations are well documented on the H-CUP website and are emphasized in [This Paper](https://www.ncbi.nlm.nih.gov/pubmed/29183077).
 
 * Must account for effects of sampling error, clustering, and stratification
 * Hospitalizations are not individual patients 
@@ -28,4 +32,4 @@ There are several special considerations that must be taken into account when pe
   * 2011 included a sampling redesign
   * 2012+ sample changed 
 
-[Data Dictionary](https://github.com/bdetweiler/stat-8960-capstone-project/wiki/Data-Dictionary)
+
