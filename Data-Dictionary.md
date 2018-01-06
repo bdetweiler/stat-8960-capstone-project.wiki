@@ -1,3 +1,6 @@
+# About
+The data dictionary is provided on the H-CUP website. We dumped the column headers and sorted the appearance of each column ordinally, then compared them with the H-CUP data dictionary. There is some empirical inconsistencies between the data dictionary and the actual datasets. We have done our best to document these inconsistencies here.
+
 # Ordinal
 Presented in the order they appear in the CSVs. 
 
