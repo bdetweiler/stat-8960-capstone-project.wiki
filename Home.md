@@ -10,3 +10,4 @@ hospital and nursing home settings given patient-to-patient or patient-to-health
 contact. We then provide recommendations for minimizing the risk and controlling the spread of CDI.
 
 # Data
+[Data Dictionary](https://github.com/bdetweiler/stat-8960-capstone-project/wiki/Data-Dictionary)
