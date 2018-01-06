@@ -1,6 +1,10 @@
 # About
 The data dictionary is provided on the H-CUP website. We dumped the column headers and sorted the appearance of each column ordinally, then compared them with the H-CUP data dictionary. There is some empirical inconsistencies between the data dictionary and the actual datasets. We have done our best to document these inconsistencies here.
 
+## Legend:
+__File(s)__:
+C = Core, H = Hospital, S = Severity, Dx = Dx_Pr_Grps, C2 = C2_Internal, Sub = Subsample
+
 # Ordinal
 Presented in the order they appear in the CSVs. 
 
@@ -342,4 +346,3 @@ Presented in the order they appear in the CSVs.
 | ~~ZIPINC4~~                                                                                        |1988-1997            | C                           |               | 1    ||
 | ~~ZIPINC8~~                                                                                        |1988-1997            | C                           |               | 1    ||
  
-C = Core, H = Hospital, S = Severity, Dx = Dx_Pr_Grps, C2 = C2_Internal, Sub = Subsample
