@@ -8,8 +8,6 @@ C = Core, H = Hospital, S = Severity, Dx = Dx_Pr_Grps, C2 = C2_Internal, Sub = S
 # Ordinal
 Presented in the order they appear in the CSVs. 
 
-# Ordinal
-
 | HCUP Data Element                                                                                  | Ideal Data Type | MonetDB Type | R Data Type | Years               | File(s)                     | Data Type     | Null |
 | -------------------------------------------------------------------------------------------------- | --------------- | ------------ | ----------- | ------------------- | --------------------------- | ------------- | ---- |
 |[KEY](https://www.hcup-us.ahrq.gov/db/vars/key/nisnote.jsp)                                         | Long            | VARCHAR(15)  | character   |1998-2011            | C, S, Dx                    | DOUBLE        |      |
