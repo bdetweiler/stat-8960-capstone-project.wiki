@@ -4,6 +4,9 @@ The data dictionary is provided on the H-CUP website. We dumped the column heade
 ## Legend:
 __File(s)__:
 C = Core, H = Hospital, S = Severity, Dx = Dx_Pr_Grps, C2 = C2_Internal, Sub = Subsample
+__Ideal Data Type__: What the column data type would be if all elements were present and valid
+__MonetDB Type__: Data type of the MonetDB column where the variable is stored
+__R Data Type__: How the data type is represented in R
 
 # Ordinal
 Presented in the order they appear in the CSVs. 
